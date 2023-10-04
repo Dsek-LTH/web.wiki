@@ -23,9 +23,9 @@
 - [Guidelines](https://github.com/Dsek-LTH/new-web/wiki/Testing)
 
 **Philosophy**
-- Goals
-- Tech stack explained
-- Conventions
+- [Goals](https://github.com/Dsek-LTH/new-web/wiki/Philosophy#goals)
+- [Tech stack explained](https://github.com/Dsek-LTH/new-web/wiki/Philosophy#tech-stack-explained)
+- [Conventions](https://github.com/Dsek-LTH/new-web/wiki/Philosophy#conventions)
 
 **Manifesto**
 - 2023
