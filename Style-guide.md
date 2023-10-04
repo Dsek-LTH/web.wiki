@@ -1,4 +1,4 @@
-# Code formatting
+# Formatting
 We use [prettier](https://prettier.io/) which is an opinionated code formatter. As such, it enforces consistent formatting throughout the codebase. Using consistent formatting makes the code easier to read for all contributors and will therefore be enforced by our continuous integration pipeline checks.
 
 # General
