@@ -14,8 +14,9 @@
 - [Dependencies](https://github.com/Dsek-LTH/new-web/wiki/Style-guide#dependencies)
 
 **Design system**
-- Libraries
-- Tips and guidelines
+- [Libraries](https://github.com/Dsek-LTH/new-web/wiki/Design-system#libraries)
+- [Coding tips](https://github.com/Dsek-LTH/new-web/wiki/Design-system#coding-tips)
+- [Design tips](https://github.com/Dsek-LTH/new-web/wiki/Design-system#design-tips)
 
 **Testing**
 - Framework
