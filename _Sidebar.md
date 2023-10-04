@@ -5,7 +5,7 @@
 - Authentication: [Auth.js](https://authjs.dev/)
 - Mobile App: [Expo](https://expo.dev/) and [React Native WebView](https://github.com/react-native-webview/react-native-webview)
 - Package mangager: [pnpm](https://pnpm.io/)
-- Internationalization: [typesafe-i18n](https://github.com/ivanhofer/typesafe-i18n)
+- Internationalization: [inlang?](https://github.com/sveltejs/kit/issues/553#issuecomment-1745226691)
 
 **Style guide**
 - [Formatting](https://github.com/Dsek-LTH/new-web/wiki/Style-guide#formatting)
