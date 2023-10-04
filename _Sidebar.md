@@ -8,8 +8,10 @@
 - Internationalization: [typesafe-i18n](https://github.com/ivanhofer/typesafe-i18n)
 
 **Style guide**
-* General
-* Folder structure
+- [Formatting](https://github.com/Dsek-LTH/new-web/wiki/Style-guide#formatting)
+- [General](https://github.com/Dsek-LTH/new-web/wiki/Style-guide#general)
+- [Folder structure](https://github.com/Dsek-LTH/new-web/wiki/Style-guide#folder-structure)
+- [Dependencies](https://github.com/Dsek-LTH/new-web/wiki/Style-guide#dependencies)
 
 **Design system**
 - Libraries
