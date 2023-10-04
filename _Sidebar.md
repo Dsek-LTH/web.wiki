@@ -15,6 +15,10 @@
 - Libraries
 - Tips and guidelines
 
+**Testing**
+- Framework
+- Guidelines
+
 **Philosophy**
 - Goals
 - Tech stack explained
