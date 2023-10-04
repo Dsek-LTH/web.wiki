@@ -17,7 +17,7 @@
 
 **Philosophy**
 - Goals
-- Tech stack
+- Tech stack explained
 - Conventions
 
 **Manifesto**
