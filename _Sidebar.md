@@ -19,8 +19,8 @@
 - [Design tips](https://github.com/Dsek-LTH/new-web/wiki/Design-system#design-tips)
 
 **Testing**
-- Framework
-- Guidelines
+- [Framework](https://github.com/Dsek-LTH/new-web/wiki/Testing)
+- [Guidelines](https://github.com/Dsek-LTH/new-web/wiki/Testing)
 
 **Philosophy**
 - Goals
