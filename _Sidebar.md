@@ -28,4 +28,4 @@
 - [Conventions](https://github.com/Dsek-LTH/new-web/wiki/Philosophy#conventions)
 
 **Manifesto**
-- 2023
+- [2023](https://github.com/Dsek-LTH/new-web/wiki/2023-Manifesto)
