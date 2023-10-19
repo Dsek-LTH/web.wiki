@@ -1,6 +1,6 @@
 _In progress (and will probably be rewritten completely...)_
 
-Some issues and thoughts:
+Some issues and thoughts on the current state of member-page:
 - The development environment is too difficult to set up and obtuse in its workings.
   - Docker isn't necessarily a great experience while developing. It would be preferable to only have to run a simple node script.
   - Our env-files need to be manually distributed to every team member. Some secrets have to be set to be able to even run the application properly.
