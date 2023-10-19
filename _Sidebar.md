@@ -5,7 +5,7 @@
 - Database ORM: [Prisma](https://www.prisma.io/)
 - Authentication: [Auth.js](https://authjs.dev/)
 - Package manager: [pnpm](https://pnpm.io/)
-- Internationalization: [inlang?](https://github.com/sveltejs/kit/issues/553#issuecomment-1745226691)
+- Internationalization: [paraglide.js?](https://github.com/inlang/monorepo/tree/main/inlang/source-code/paraglide/paraglide-js)
 
 **Style guide**
 - [Formatting](https://github.com/Dsek-LTH/new-web/wiki/Style-guide#formatting)
