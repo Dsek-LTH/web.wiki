@@ -6,7 +6,7 @@ With that said, some basic components would be tedious to re-implement over and 
 _Icon library: TBD._
 
 # Mobile first
-We should always attempt to make designs that are responsive - designs and layouts that look good no matter which screen they are viewed on. With that in mind it's appropriate to start by making the designs look good on mobile. Mobile designs tend to look a lot better on desktop than the other way around. Additionally, while we don't have device-usage statistics it's probably fair to say that a large-portion of our page visits are on mobile.
+We should always attempt to make designs that are fluid and responsive - designs and layouts that look good no matter which screen they are viewed on. With that in mind it's appropriate to start by making the designs look good on mobile. Mobile designs tend to look a lot better on desktop than the other way around. Additionally, while we don't have device-usage statistics it's probably fair to say that a large-portion of our page visits are on mobile.
 
 # Coding tips
 - Use the [daisyUI](https://daisyui.com/components/) documentation to find pre-made components.
