@@ -15,6 +15,7 @@
 
 **Design system**
 - [Libraries](https://github.com/Dsek-LTH/new-web/wiki/Design-system#libraries)
+- [Mobile first] (https://github.com/Dsek-LTH/new-web/wiki/Design-system#mobile-first)
 - [Coding tips](https://github.com/Dsek-LTH/new-web/wiki/Design-system#coding-tips)
 - [Design tips](https://github.com/Dsek-LTH/new-web/wiki/Design-system#design-tips)
 
