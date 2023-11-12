@@ -1,5 +1,5 @@
 **Tech stack**
-- Application framework: [Svelte](https://svelte.dev/) and [SvelteKit](https://kit.svelte.dev/)
+- Framework: [Svelte](https://svelte.dev/) and [SvelteKit](https://kit.svelte.dev/)
 - Mobile App: [Expo](https://expo.dev/) and [React Native WebView](https://github.com/react-native-webview/react-native-webview)
 - Styling: [daisyUI](https://daisyui.com/) and [Tailwind CSS](https://tailwindcss.com/)
 - Database ORM: [Prisma](https://www.prisma.io/)
