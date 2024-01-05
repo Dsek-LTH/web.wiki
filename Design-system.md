@@ -3,7 +3,7 @@
 
 With that said, some basic components would be tedious to re-implement over and over again. To avoid that we use **daisyUI** which is a CSS component library built on top of Tailwind CSS. It provides 50+ basic components that are used to quickly implement basic UI elements.
 
-_Icon library: TBD._
+Finally, __Iconify__ provides us with icons (they have 200 000+ icons!). We use their [Tailwind CSS plugin](https://iconify.design/docs/usage/css/tailwind/) to allows us to pick icons by simply entering class names, i.e `class="i-mdi-coffee"`. To ensure we choose consistently styled icons we only use the Material Design Icons icon pack (`mdi`). There are [icon browsers](https://icones.js.org/collection/mdi) available if you need help picking an icon, but the IDE autocompletion is generally pretty useful for quickly finding an icon.
 
 # Mobile first
 We should always attempt to make designs that are fluid and responsive - designs and layouts that look good no matter which screen they are viewed on. With that in mind it's appropriate to start by making the designs look good on mobile. Mobile designs tend to look a lot better on desktop than the other way around. Additionally, while we don't have device-usage statistics it's probably fair to say that a large-portion of our page visits are on mobile.
