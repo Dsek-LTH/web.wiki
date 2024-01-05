@@ -13,9 +13,9 @@ We should always attempt to make designs that are fluid and responsive - designs
 - Use a [Tailwind CSS cheat sheet](https://tailwindcomponents.com/cheatsheet/).
 
 # Design tips
+- Start by designing the simplest layout - often this a single column layout for narrow screens.
 - Use larger shadows for larger elements.
 - Use a larger border radius for larger elements.
 - Use colors to create hierarchy, i.e for the most important action in a dialog window.
 - Use shadows for floating elements.
 - More white space usually looks better.
-- Avoid using hex colors and prefer HSL.
