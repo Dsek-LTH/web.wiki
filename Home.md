@@ -1,6 +1,9 @@
 Welcome to the wiki! These pages contain more in-depth information about how to contribute to the project and some information about the design philosophy that shapes it.
 
 # FAQ
+## What is `[[lang=lang]]`?
+Not yet answered.
+
 ## How do I setup `.env.local`?
 
 Copy .env into .env.local
