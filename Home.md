@@ -1,7 +1,7 @@
 Welcome to the wiki! These pages contain more in-depth information about how to contribute to the project and some information about the design philosophy that shapes it.
 
 # FAQ
-## What is there a folder named `[[lang=lang]]`?
+## What is `[[lang=lang]]`?
 Not yet answered.
 
 ## `Cannot stringify POJOs with symbolic keys`
