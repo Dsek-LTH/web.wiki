@@ -4,9 +4,6 @@ Welcome to the wiki! These pages contain more in-depth information about how to 
 ## What is `[[lang=lang]]`?
 Not yet answered.
 
-## `Cannot stringify POJOs with symbolic keys`
-Add `.then(translated)` to your Prisma query.
-
 ## How do I setup `.env.local`?
 
 Copy .env into .env.local
