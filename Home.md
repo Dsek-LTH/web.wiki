@@ -1,8 +1,12 @@
 Welcome to the wiki! These pages contain more in-depth information about how to contribute to the project and some information about the design philosophy that shapes it.
 
 # FAQ
-## What is `[[lang=lang]]`?
+## Why is there an `(app)` folder?
 Not yet answered.
+
+## Why does my Markdown content shift around when the page loads?
+If you wrap Markdown content with a link (an anchor tag), there's a good chance that this behaviour will occur. This is because nested <a> tags are [prohibited in HTML](https://stackoverflow.com/questions/13052598/creating-anchor-tag-inside-anchor-tag). You can solve the issue by wrapping your Markdown content with a button instead that programmatically navigates.
+
 
 ## How do I setup `.env.local`?
 
